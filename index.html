@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>数独闯关</title>
+<style>
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+    background: linear-gradient(180deg, #fff7f2 0%, #ffe8f0 55%, #eef6ff 100%);
+    color: #4a3550;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100dvh;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  main { width: min(420px, 100%); text-align: center; }
+  h1 { font-size: 32px; margin: 0 0 8px; }
+  p { margin: 0 0 28px; font-size: 18px; color: #7a5d78; }
+  a.card {
+    display: block;
+    text-decoration: none;
+    border-radius: 24px;
+    padding: 28px 20px;
+    margin: 16px 0;
+    font-size: 28px;
+    font-weight: 800;
+    box-shadow: 0 6px 0 rgba(0,0,0,.08);
+  }
+  a.tt { background: #dff1ff; color: #1d5f8a; }
+  a.xx { background: #ffd6e6; color: #b23a6b; }
+  a.card:active { transform: translateY(3px); box-shadow: 0 3px 0 rgba(0,0,0,.08); }
+</style>
+</head>
+<body>
+<main>
+  <h1>数独闯关</h1>
+  <p>选一个开始玩</p>
+  <a class="card tt" href="tiantian.html">天天的数独</a>
+  <a class="card xx" href="xixi.html">汐汐的数独</a>
+</main>
+</body>
+</html>
