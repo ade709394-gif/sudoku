@@ -11,8 +11,22 @@ h1{font-size:20px}.小{color:#999;font-size:13px;line-height:1.6}
 .无{background:#444;padding:2px 8px;border-radius:8px;font-size:13px}
 a.开{display:inline-block;margin-top:10px;background:#ff6b3d;color:#fff;text-decoration:none;
 padding:10px 14px;border-radius:10px;font-size:15px;font-weight:600}
+.标签{display:flex;gap:6px;margin:12px 0;position:sticky;top:0;background:#111;padding:8px 0;flex-wrap:wrap}
+.标签 button{flex:1;min-width:70px;padding:10px 2px;border:0;border-radius:10px;background:#2a2a2c;color:#ccc;font-size:14px}
+.标签 button.on{background:#ff6b3d;color:#fff;font-weight:600}.板{display:none}.板.on{display:block}
 </style></head><body>
 <h1>FB 同行独立站（挂 H5）</h1>
-<div class="小">更新于 12-23 04:57 ｜ 只列同行自己的独立站，且是挂 H5 的 ｜ 点橙色按钮直接打开那个站 ｜ 想看最新请手动刷新</div>
-<div class="卡"><div class="名">还没有刷到</div><div class="说">登录 3 个 FB 号并养号之后，刷到「同行 + 独立站 + 挂 H5」就会出现在这里。打开本页就能直接点进那个站。</div></div>
+<div class="小">更新于 12-23 06:05 ｜ 打开就是分类 ｜ 点橙色按钮直接进那个站 ｜ 想看最新请手动刷新</div>
+<div class="标签">
+<button class="on" onclick="切(0)">独立站H5</button>
+<button onclick="切(1)">我们有</button>
+<button onclick="切(2)">我们没有</button>
+<button onclick="切(3)">刚刷到</button>
+</div>
+<div class="板 on"><div class="卡"><div class="名">还没有</div><div class="说">登录 FB 号并开始刷之后，独立站 H5 会按分类出现在这里。点上面的分类就能看。</div></div></div>
+<div class="板"><div class="卡"><div class="名">还没有</div><div class="说">库里有的剧会放这里。</div></div></div>
+<div class="板"><div class="卡"><div class="名">还没有</div><div class="说">库里没有的剧会放这里。</div></div></div>
+<div class="板"><div class="卡"><div class="名">还没有</div><div class="说">今天刚刷到的会放这里。</div></div></div>
+<script>function 切(i){var b=document.querySelectorAll('.标签 button'),p=document.querySelectorAll('.板');
+for(var k=0;k<4;k++){b[k].className=k==i?'on':'';p[k].className=k==i?'板 on':'板';}}</script>
 </body></html>
